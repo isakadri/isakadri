@@ -1,5 +1,5 @@
 # 💫 About Me:
-i am a computure Science graduated student<br>i am master at java fullstack and DataScience<br> I Have Strong Knowledge Of Databases and Architectures,DSA,HTMl ,Css ,JavaScript,React<br>Java,SpringBoot,Hibernate,Spring Security,JWT<br>
+i am a computure Science graduated student<br>i am master at java fullstack<br> I Have Strong Knowledge Of Databases and Architectures,DSA,HTMl ,Css ,JavaScript,React<br>Java,SpringBoot,Hibernate,Spring Security,JWT<br>
 
 
 ## 🌐 Socials:
